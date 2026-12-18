@@ -1,29 +1,29 @@
 {
-  "totalBlocked": 573,
-  "threats24h": 573,
-  "requests24h": 489584,
-  "passed24h": 489011,
-  "visits24h": 5599,
-  "pageViews24h": 19965,
+  "totalBlocked": 1837,
+  "threats24h": 1837,
+  "requests24h": 472518,
+  "passed24h": 470681,
+  "visits24h": 5500,
+  "pageViews24h": 19538,
   "actions": {},
   "byCountry": [
-    {
-      "code": "AR",
-      "name": "ARGENTINA",
-      "flag": "🇦🇷",
-      "lat": -34.6,
-      "lon": -58.4,
-      "count": 99,
-      "weight": 18
-    },
     {
       "code": "NL",
       "name": "PAÍSES BAJOS",
       "flag": "🇳🇱",
       "lat": 52.4,
       "lon": 4.9,
-      "count": 95,
-      "weight": 17
+      "count": 1345,
+      "weight": 74
+    },
+    {
+      "code": "AR",
+      "name": "ARGENTINA",
+      "flag": "🇦🇷",
+      "lat": -34.6,
+      "lon": -58.4,
+      "count": 100,
+      "weight": 5
     },
     {
       "code": "IR",
@@ -31,8 +31,8 @@
       "flag": "🇮🇷",
       "lat": 35.7,
       "lon": 51.4,
-      "count": 83,
-      "weight": 15
+      "count": 81,
+      "weight": 4
     },
     {
       "code": "ID",
@@ -40,8 +40,8 @@
       "flag": "🇮🇩",
       "lat": -6.2,
       "lon": 106.8,
-      "count": 51,
-      "weight": 9
+      "count": 55,
+      "weight": 3
     },
     {
       "code": "FR",
@@ -49,8 +49,8 @@
       "flag": "🇫🇷",
       "lat": 48.9,
       "lon": 2.3,
-      "count": 35,
-      "weight": 6
+      "count": 45,
+      "weight": 2
     },
     {
       "code": "IN",
@@ -58,8 +58,8 @@
       "flag": "🇮🇳",
       "lat": 28.6,
       "lon": 77.2,
-      "count": 32,
-      "weight": 6
+      "count": 33,
+      "weight": 2
     },
     {
       "code": "SG",
@@ -67,8 +67,8 @@
       "flag": "🇸🇬",
       "lat": 1.35,
       "lon": 103.8,
-      "count": 30,
-      "weight": 5
+      "count": 29,
+      "weight": 2
     },
     {
       "code": "GB",
@@ -76,17 +76,8 @@
       "flag": "🇬🇧",
       "lat": 51.5,
       "lon": -0.13,
-      "count": 27,
-      "weight": 5
-    },
-    {
-      "code": "DE",
-      "name": "ALEMANIA",
-      "flag": "🇩🇪",
-      "lat": 52.5,
-      "lon": 13.4,
-      "count": 22,
-      "weight": 4
+      "count": 28,
+      "weight": 2
     },
     {
       "code": "HK",
@@ -95,7 +86,16 @@
       "lat": 22.3,
       "lon": 114.2,
       "count": 20,
-      "weight": 4
+      "weight": 1
+    },
+    {
+      "code": "DE",
+      "name": "ALEMANIA",
+      "flag": "🇩🇪",
+      "lat": 52.5,
+      "lon": 13.4,
+      "count": 18,
+      "weight": 1
     },
     {
       "code": "CN",
@@ -104,7 +104,7 @@
       "lat": 39.9,
       "lon": 116.4,
       "count": 15,
-      "weight": 3
+      "weight": 1
     },
     {
       "code": "KR",
@@ -113,7 +113,7 @@
       "lat": 37.5,
       "lon": 127,
       "count": 15,
-      "weight": 3
+      "weight": 1
     },
     {
       "code": "CL",
@@ -121,8 +121,8 @@
       "flag": "🇨🇱",
       "lat": -33.4,
       "lon": -70.6,
-      "count": 9,
-      "weight": 2
+      "count": 8,
+      "weight": 1
     },
     {
       "code": "BR",
@@ -130,7 +130,7 @@
       "flag": "🇧🇷",
       "lat": -23.5,
       "lon": -46.6,
-      "count": 5,
+      "count": 6,
       "weight": 1
     },
     {
@@ -152,6 +152,24 @@
       "weight": 1
     },
     {
+      "code": "PL",
+      "name": "POLONIA",
+      "flag": "🇵🇱",
+      "lat": 52.23,
+      "lon": 21.01,
+      "count": 3,
+      "weight": 1
+    },
+    {
+      "code": "US",
+      "name": "EE.UU.",
+      "flag": "🇺🇸",
+      "lat": 38.9,
+      "lon": -77,
+      "count": 3,
+      "weight": 1
+    },
+    {
       "code": "ES",
       "name": "ESPAÑA",
       "flag": "🇪🇸",
@@ -168,51 +186,9 @@
       "lon": 120.98,
       "count": 3,
       "weight": 1
-    },
-    {
-      "code": "UA",
-      "name": "UCRANIA",
-      "flag": "🇺🇦",
-      "lat": 50.4,
-      "lon": 30.5,
-      "count": 2,
-      "weight": 1
-    },
-    {
-      "code": "SA",
-      "name": "ARABIA SAUDÍ",
-      "flag": "🇸🇦",
-      "lat": 24.71,
-      "lon": 46.67,
-      "count": 1,
-      "weight": 1
     }
   ],
   "byHour24h": [
-    {
-      "hour": "2026-12-17T20:00:00Z",
-      "requests": 23173,
-      "threats": 14,
-      "passed": 23159
-    },
-    {
-      "hour": "2026-12-17T21:00:00Z",
-      "requests": 22841,
-      "threats": 7,
-      "passed": 22834
-    },
-    {
-      "hour": "2026-12-17T22:00:00Z",
-      "requests": 21413,
-      "threats": 9,
-      "passed": 21404
-    },
-    {
-      "hour": "2026-12-17T23:00:00Z",
-      "requests": 19622,
-      "threats": 10,
-      "passed": 19612
-    },
     {
       "hour": "2026-12-18T00:00:00Z",
       "requests": 18173,
@@ -329,9 +305,33 @@
     },
     {
       "hour": "2026-12-18T19:00:00Z",
-      "requests": 15937,
-      "threats": 18,
-      "passed": 15919
+      "requests": 22825,
+      "threats": 28,
+      "passed": 22797
+    },
+    {
+      "hour": "2026-12-18T20:00:00Z",
+      "requests": 21690,
+      "threats": 20,
+      "passed": 21670
+    },
+    {
+      "hour": "2026-12-18T21:00:00Z",
+      "requests": 21222,
+      "threats": 15,
+      "passed": 21207
+    },
+    {
+      "hour": "2026-12-18T22:00:00Z",
+      "requests": 18812,
+      "threats": 1257,
+      "passed": 17555
+    },
+    {
+      "hour": "2026-12-18T23:00:00Z",
+      "requests": 1371,
+      "threats": 2,
+      "passed": 1369
     }
   ],
   "byDay7d": [
@@ -373,36 +373,16 @@
     },
     {
       "date": "2026-12-18",
-      "requests": 402598,
-      "threats": 533,
-      "passed": 402065
+      "requests": 472270,
+      "threats": 1836,
+      "passed": 470434
     }
   ],
   "byHourVisitors24h": [
     {
-      "hour": "2026-12-17T19:00:00Z",
-      "pageViews": 283,
-      "visits": 87
-    },
-    {
-      "hour": "2026-12-17T20:00:00Z",
-      "pageViews": 900,
-      "visits": 237
-    },
-    {
-      "hour": "2026-12-17T21:00:00Z",
-      "pageViews": 933,
-      "visits": 241
-    },
-    {
-      "hour": "2026-12-17T22:00:00Z",
-      "pageViews": 874,
-      "visits": 269
-    },
-    {
       "hour": "2026-12-17T23:00:00Z",
-      "pageViews": 792,
-      "visits": 223
+      "pageViews": 683,
+      "visits": 192
     },
     {
       "hour": "2026-12-18T00:00:00Z",
@@ -501,8 +481,28 @@
     },
     {
       "hour": "2026-12-18T19:00:00Z",
-      "pageViews": 655,
-      "visits": 186
+      "pageViews": 904,
+      "visits": 251
+    },
+    {
+      "hour": "2026-12-18T20:00:00Z",
+      "pageViews": 835,
+      "visits": 235
+    },
+    {
+      "hour": "2026-12-18T21:00:00Z",
+      "pageViews": 833,
+      "visits": 255
+    },
+    {
+      "hour": "2026-12-18T22:00:00Z",
+      "pageViews": 675,
+      "visits": 188
+    },
+    {
+      "hour": "2026-12-18T23:00:00Z",
+      "pageViews": 80,
+      "visits": 23
     }
   ],
   "byDayVisitors7d": [
@@ -538,11 +538,11 @@
     },
     {
       "date": "2026-12-18",
-      "pageViews": 16183,
-      "visits": 4542
+      "pageViews": 18855,
+      "visits": 5308
     }
   ],
-  "ts": 1797622951310,
+  "ts": 1797635326369,
   "_meta": {
     "ok": true,
     "errors": [],
