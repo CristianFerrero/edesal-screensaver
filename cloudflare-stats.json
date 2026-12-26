@@ -1,10 +1,10 @@
 {
-  "totalBlocked": 725,
-  "threats24h": 725,
-  "requests24h": 147478,
-  "passed24h": 146753,
-  "visits24h": 2396,
-  "pageViews24h": 6702,
+  "totalBlocked": 782,
+  "threats24h": 782,
+  "requests24h": 199644,
+  "passed24h": 198862,
+  "visits24h": 2925,
+  "pageViews24h": 8496,
   "actions": {},
   "byCountry": [
     {
@@ -13,8 +13,8 @@
       "flag": "🇳🇱",
       "lat": 52.4,
       "lon": 4.9,
-      "count": 201,
-      "weight": 33
+      "count": 180,
+      "weight": 31
     },
     {
       "code": "IR",
@@ -23,7 +23,7 @@
       "lat": 35.7,
       "lon": 51.4,
       "count": 91,
-      "weight": 15
+      "weight": 16
     },
     {
       "code": "AR",
@@ -31,8 +31,8 @@
       "flag": "🇦🇷",
       "lat": -34.6,
       "lon": -58.4,
-      "count": 64,
-      "weight": 11
+      "count": 83,
+      "weight": 14
     },
     {
       "code": "AU",
@@ -44,31 +44,13 @@
       "weight": 9
     },
     {
-      "code": "IN",
-      "name": "INDIA",
-      "flag": "🇮🇳",
-      "lat": 28.6,
-      "lon": 77.2,
-      "count": 37,
-      "weight": 6
-    },
-    {
       "code": "ID",
       "name": "INDONESIA",
       "flag": "🇮🇩",
       "lat": -6.2,
       "lon": 106.8,
-      "count": 31,
-      "weight": 5
-    },
-    {
-      "code": "HK",
-      "name": "HONG KONG",
-      "flag": "🇭🇰",
-      "lat": 22.3,
-      "lon": 114.2,
-      "count": 30,
-      "weight": 5
+      "count": 44,
+      "weight": 8
     },
     {
       "code": "DE",
@@ -76,34 +58,43 @@
       "flag": "🇩🇪",
       "lat": 52.5,
       "lon": 13.4,
-      "count": 21,
+      "count": 23,
+      "weight": 4
+    },
+    {
+      "code": "IN",
+      "name": "INDIA",
+      "flag": "🇮🇳",
+      "lat": 28.6,
+      "lon": 77.2,
+      "count": 22,
+      "weight": 4
+    },
+    {
+      "code": "IT",
+      "name": "ITALIA",
+      "flag": "🇮🇹",
+      "lat": 41.9,
+      "lon": 12.5,
+      "count": 20,
       "weight": 3
     },
     {
-      "code": "GB",
-      "name": "REINO UNIDO",
-      "flag": "🇬🇧",
-      "lat": 51.5,
-      "lon": -0.13,
-      "count": 18,
-      "weight": 3
-    },
-    {
-      "code": "CL",
-      "name": "CHILE",
-      "flag": "🇨🇱",
-      "lat": -33.4,
-      "lon": -70.6,
-      "count": 10,
+      "code": "HK",
+      "name": "HONG KONG",
+      "flag": "🇭🇰",
+      "lat": 22.3,
+      "lon": 114.2,
+      "count": 11,
       "weight": 2
     },
     {
-      "code": "CN",
-      "name": "CHINA",
-      "flag": "🇨🇳",
-      "lat": 39.9,
-      "lon": 116.4,
-      "count": 9,
+      "code": "FR",
+      "name": "FRANCIA",
+      "flag": "🇫🇷",
+      "lat": 48.9,
+      "lon": 2.3,
+      "count": 8,
       "weight": 1
     },
     {
@@ -112,7 +103,16 @@
       "flag": "🇧🇷",
       "lat": -23.5,
       "lon": -46.6,
-      "count": 9,
+      "count": 7,
+      "weight": 1
+    },
+    {
+      "code": "CN",
+      "name": "CHINA",
+      "flag": "🇨🇳",
+      "lat": 39.9,
+      "lon": 116.4,
+      "count": 7,
       "weight": 1
     },
     {
@@ -125,21 +125,21 @@
       "weight": 1
     },
     {
-      "code": "FR",
-      "name": "FRANCIA",
-      "flag": "🇫🇷",
-      "lat": 48.9,
-      "lon": 2.3,
+      "code": "US",
+      "name": "EE.UU.",
+      "flag": "🇺🇸",
+      "lat": 38.9,
+      "lon": -77,
       "count": 5,
       "weight": 1
     },
     {
-      "code": "PL",
-      "name": "POLONIA",
-      "flag": "🇵🇱",
-      "lat": 52.23,
-      "lon": 21.01,
-      "count": 3,
+      "code": "GB",
+      "name": "REINO UNIDO",
+      "flag": "🇬🇧",
+      "lat": 51.5,
+      "lon": -0.13,
+      "count": 5,
       "weight": 1
     },
     {
@@ -152,11 +152,11 @@
       "weight": 1
     },
     {
-      "code": "RO",
-      "name": "RUMANIA",
-      "flag": "🇷🇴",
-      "lat": 44.4,
-      "lon": 26.1,
+      "code": "PL",
+      "name": "POLONIA",
+      "flag": "🇵🇱",
+      "lat": 52.23,
+      "lon": 21.01,
       "count": 3,
       "weight": 1
     },
@@ -189,48 +189,6 @@
     }
   ],
   "byHour24h": [
-    {
-      "hour": "2026-12-25T07:00:00Z",
-      "requests": 2573,
-      "threats": 8,
-      "passed": 2565
-    },
-    {
-      "hour": "2026-12-25T08:00:00Z",
-      "requests": 567,
-      "threats": 5,
-      "passed": 562
-    },
-    {
-      "hour": "2026-12-25T09:00:00Z",
-      "requests": 1008,
-      "threats": 11,
-      "passed": 997
-    },
-    {
-      "hour": "2026-12-25T10:00:00Z",
-      "requests": 1471,
-      "threats": 5,
-      "passed": 1466
-    },
-    {
-      "hour": "2026-12-25T11:00:00Z",
-      "requests": 1927,
-      "threats": 65,
-      "passed": 1862
-    },
-    {
-      "hour": "2026-12-25T12:00:00Z",
-      "requests": 2309,
-      "threats": 38,
-      "passed": 2271
-    },
-    {
-      "hour": "2026-12-25T13:00:00Z",
-      "requests": 4612,
-      "threats": 62,
-      "passed": 4550
-    },
     {
       "hour": "2026-12-25T14:00:00Z",
       "requests": 7187,
@@ -329,9 +287,51 @@
     },
     {
       "hour": "2026-12-26T06:00:00Z",
-      "requests": 3528,
-      "threats": 5,
-      "passed": 3523
+      "requests": 4835,
+      "threats": 6,
+      "passed": 4829
+    },
+    {
+      "hour": "2026-12-26T07:00:00Z",
+      "requests": 4511,
+      "threats": 17,
+      "passed": 4494
+    },
+    {
+      "hour": "2026-12-26T08:00:00Z",
+      "requests": 4263,
+      "threats": 26,
+      "passed": 4237
+    },
+    {
+      "hour": "2026-12-26T09:00:00Z",
+      "requests": 6176,
+      "threats": 14,
+      "passed": 6162
+    },
+    {
+      "hour": "2026-12-26T10:00:00Z",
+      "requests": 6763,
+      "threats": 20,
+      "passed": 6743
+    },
+    {
+      "hour": "2026-12-26T11:00:00Z",
+      "requests": 11164,
+      "threats": 145,
+      "passed": 11019
+    },
+    {
+      "hour": "2026-12-26T12:00:00Z",
+      "requests": 20342,
+      "threats": 16,
+      "passed": 20326
+    },
+    {
+      "hour": "2026-12-26T13:00:00Z",
+      "requests": 12107,
+      "threats": 12,
+      "passed": 12095
     }
   ],
   "byDay7d": [
@@ -373,51 +373,16 @@
     },
     {
       "date": "2026-12-26",
-      "requests": 54599,
-      "threats": 198,
-      "passed": 54401
+      "requests": 120915,
+      "threats": 445,
+      "passed": 120470
     }
   ],
   "byHourVisitors24h": [
     {
-      "hour": "2026-12-25T06:00:00Z",
-      "pageViews": 163,
-      "visits": 124
-    },
-    {
-      "hour": "2026-12-25T07:00:00Z",
-      "pageViews": 150,
-      "visits": 83
-    },
-    {
-      "hour": "2026-12-25T08:00:00Z",
-      "pageViews": 79,
-      "visits": 36
-    },
-    {
-      "hour": "2026-12-25T09:00:00Z",
-      "pageViews": 98,
-      "visits": 40
-    },
-    {
-      "hour": "2026-12-25T10:00:00Z",
-      "pageViews": 110,
-      "visits": 48
-    },
-    {
-      "hour": "2026-12-25T11:00:00Z",
-      "pageViews": 115,
-      "visits": 47
-    },
-    {
-      "hour": "2026-12-25T12:00:00Z",
-      "pageViews": 138,
-      "visits": 58
-    },
-    {
       "hour": "2026-12-25T13:00:00Z",
-      "pageViews": 226,
-      "visits": 83
+      "pageViews": 71,
+      "visits": 30
     },
     {
       "hour": "2026-12-25T14:00:00Z",
@@ -501,8 +466,43 @@
     },
     {
       "hour": "2026-12-26T06:00:00Z",
-      "pageViews": 156,
-      "visits": 76
+      "pageViews": 218,
+      "visits": 102
+    },
+    {
+      "hour": "2026-12-26T07:00:00Z",
+      "pageViews": 214,
+      "visits": 95
+    },
+    {
+      "hour": "2026-12-26T08:00:00Z",
+      "pageViews": 214,
+      "visits": 93
+    },
+    {
+      "hour": "2026-12-26T09:00:00Z",
+      "pageViews": 289,
+      "visits": 127
+    },
+    {
+      "hour": "2026-12-26T10:00:00Z",
+      "pageViews": 311,
+      "visits": 115
+    },
+    {
+      "hour": "2026-12-26T11:00:00Z",
+      "pageViews": 468,
+      "visits": 134
+    },
+    {
+      "hour": "2026-12-26T12:00:00Z",
+      "pageViews": 755,
+      "visits": 282
+    },
+    {
+      "hour": "2026-12-26T13:00:00Z",
+      "pageViews": 489,
+      "visits": 146
     }
   ],
   "byDayVisitors7d": [
@@ -538,11 +538,11 @@
     },
     {
       "date": "2026-12-26",
-      "pageViews": 2279,
-      "visits": 757
+      "pageViews": 5081,
+      "visits": 1775
     }
   ],
-  "ts": 1798266994175,
+  "ts": 1798292659893,
   "_meta": {
     "ok": true,
     "errors": [],
@@ -553,9 +553,7 @@
       "PY",
       "EE",
       "IQ",
-      "VE",
-      "AZ",
-      "DZ"
+      "VE"
     ],
     "rumOk": true,
     "siteTag": "bf54020f1ff6456180c34a69544d8782"
