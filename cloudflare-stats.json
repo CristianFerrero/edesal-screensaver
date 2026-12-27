@@ -1,10 +1,10 @@
 {
-  "totalBlocked": 689,
-  "threats24h": 689,
-  "requests24h": 263052,
-  "passed24h": 262363,
-  "visits24h": 3509,
-  "pageViews24h": 11040,
+  "totalBlocked": 780,
+  "threats24h": 780,
+  "requests24h": 272241,
+  "passed24h": 271461,
+  "visits24h": 3548,
+  "pageViews24h": 11269,
   "actions": {},
   "byCountry": [
     {
@@ -13,8 +13,8 @@
       "flag": "🇳🇱",
       "lat": 52.4,
       "lon": 4.9,
-      "count": 209,
-      "weight": 35
+      "count": 297,
+      "weight": 43
     },
     {
       "code": "AR",
@@ -22,8 +22,8 @@
       "flag": "🇦🇷",
       "lat": -34.6,
       "lon": -58.4,
-      "count": 106,
-      "weight": 18
+      "count": 110,
+      "weight": 16
     },
     {
       "code": "IR",
@@ -31,8 +31,8 @@
       "flag": "🇮🇷",
       "lat": 35.7,
       "lon": 51.4,
-      "count": 90,
-      "weight": 15
+      "count": 92,
+      "weight": 13
     },
     {
       "code": "AU",
@@ -40,8 +40,8 @@
       "flag": "🇦🇺",
       "lat": -33.87,
       "lon": 151.2,
-      "count": 55,
-      "weight": 9
+      "count": 54,
+      "weight": 8
     },
     {
       "code": "ID",
@@ -49,8 +49,17 @@
       "flag": "🇮🇩",
       "lat": -6.2,
       "lon": 106.8,
-      "count": 37,
-      "weight": 6
+      "count": 34,
+      "weight": 5
+    },
+    {
+      "code": "DE",
+      "name": "ALEMANIA",
+      "flag": "🇩🇪",
+      "lat": 52.5,
+      "lon": 13.4,
+      "count": 22,
+      "weight": 3
     },
     {
       "code": "IT",
@@ -59,15 +68,6 @@
       "lat": 41.9,
       "lon": 12.5,
       "count": 20,
-      "weight": 3
-    },
-    {
-      "code": "DE",
-      "name": "ALEMANIA",
-      "flag": "🇩🇪",
-      "lat": 52.5,
-      "lon": 13.4,
-      "count": 17,
       "weight": 3
     },
     {
@@ -80,30 +80,12 @@
       "weight": 2
     },
     {
-      "code": "HK",
-      "name": "HONG KONG",
-      "flag": "🇭🇰",
-      "lat": 22.3,
-      "lon": 114.2,
-      "count": 11,
-      "weight": 2
-    },
-    {
       "code": "US",
       "name": "EE.UU.",
       "flag": "🇺🇸",
       "lat": 38.9,
       "lon": -77,
       "count": 7,
-      "weight": 1
-    },
-    {
-      "code": "BR",
-      "name": "BRASIL",
-      "flag": "🇧🇷",
-      "lat": -23.5,
-      "lon": -46.6,
-      "count": 6,
       "weight": 1
     },
     {
@@ -116,12 +98,30 @@
       "weight": 1
     },
     {
+      "code": "HK",
+      "name": "HONG KONG",
+      "flag": "🇭🇰",
+      "lat": 22.3,
+      "lon": 114.2,
+      "count": 6,
+      "weight": 1
+    },
+    {
       "code": "KR",
       "name": "COREA SUR",
       "flag": "🇰🇷",
       "lat": 37.5,
       "lon": 127,
       "count": 6,
+      "weight": 1
+    },
+    {
+      "code": "BR",
+      "name": "BRASIL",
+      "flag": "🇧🇷",
+      "lat": -23.5,
+      "lon": -46.6,
+      "count": 5,
       "weight": 1
     },
     {
@@ -143,12 +143,21 @@
       "weight": 1
     },
     {
+      "code": "FI",
+      "name": "FINLANDIA",
+      "flag": "🇫🇮",
+      "lat": 60.17,
+      "lon": 24.94,
+      "count": 3,
+      "weight": 1
+    },
+    {
       "code": "FR",
       "name": "FRANCIA",
       "flag": "🇫🇷",
       "lat": 48.9,
       "lon": 2.3,
-      "count": 4,
+      "count": 3,
       "weight": 1
     },
     {
@@ -170,43 +179,16 @@
       "weight": 1
     },
     {
-      "code": "SE",
-      "name": "SUECIA",
-      "flag": "🇸🇪",
-      "lat": 59.33,
-      "lon": 18.06,
-      "count": 1,
-      "weight": 1
-    },
-    {
-      "code": "JP",
-      "name": "JAPÓN",
-      "flag": "🇯🇵",
-      "lat": 35.7,
-      "lon": 139.69,
+      "code": "PK",
+      "name": "PAKISTÁN",
+      "flag": "🇵🇰",
+      "lat": 33.7,
+      "lon": 73.05,
       "count": 1,
       "weight": 1
     }
   ],
   "byHour24h": [
-    {
-      "hour": "2026-12-25T23:00:00Z",
-      "requests": 10237,
-      "threats": 17,
-      "passed": 10220
-    },
-    {
-      "hour": "2026-12-26T00:00:00Z",
-      "requests": 11096,
-      "threats": 19,
-      "passed": 11077
-    },
-    {
-      "hour": "2026-12-26T01:00:00Z",
-      "requests": 9802,
-      "threats": 22,
-      "passed": 9780
-    },
     {
       "hour": "2026-12-26T02:00:00Z",
       "requests": 10990,
@@ -329,18 +311,30 @@
     },
     {
       "hour": "2026-12-26T22:00:00Z",
-      "requests": 3477,
-      "threats": 5,
-      "passed": 3472
+      "requests": 11680,
+      "threats": 16,
+      "passed": 11664
+    },
+    {
+      "hour": "2026-12-26T23:00:00Z",
+      "requests": 10618,
+      "threats": 12,
+      "passed": 10606
+    },
+    {
+      "hour": "2026-12-27T00:00:00Z",
+      "requests": 13391,
+      "threats": 63,
+      "passed": 13328
+    },
+    {
+      "hour": "2026-12-27T01:00:00Z",
+      "requests": 8112,
+      "threats": 63,
+      "passed": 8049
     }
   ],
   "byDay7d": [
-    {
-      "date": "2026-12-20",
-      "requests": 190128,
-      "threats": 595,
-      "passed": 189533
-    },
     {
       "date": "2026-12-21",
       "requests": 441596,
@@ -373,31 +367,22 @@
     },
     {
       "date": "2026-12-26",
-      "requests": 252986,
-      "threats": 673,
-      "passed": 252313
+      "requests": 271636,
+      "threats": 695,
+      "passed": 270941
+    },
+    {
+      "date": "2026-12-27",
+      "requests": 21453,
+      "threats": 126,
+      "passed": 21327
     }
   ],
   "byHourVisitors24h": [
     {
-      "hour": "2026-12-25T22:00:00Z",
-      "pageViews": 205,
-      "visits": 73
-    },
-    {
-      "hour": "2026-12-25T23:00:00Z",
-      "pageViews": 429,
-      "visits": 159
-    },
-    {
-      "hour": "2026-12-26T00:00:00Z",
-      "pageViews": 475,
-      "visits": 149
-    },
-    {
       "hour": "2026-12-26T01:00:00Z",
-      "pageViews": 405,
-      "visits": 122
+      "pageViews": 114,
+      "visits": 35
     },
     {
       "hour": "2026-12-26T02:00:00Z",
@@ -501,16 +486,26 @@
     },
     {
       "hour": "2026-12-26T22:00:00Z",
-      "pageViews": 167,
-      "visits": 52
+      "pageViews": 488,
+      "visits": 148
+    },
+    {
+      "hour": "2026-12-26T23:00:00Z",
+      "pageViews": 430,
+      "visits": 147
+    },
+    {
+      "hour": "2026-12-27T00:00:00Z",
+      "pageViews": 543,
+      "visits": 162
+    },
+    {
+      "hour": "2026-12-27T01:00:00Z",
+      "pageViews": 335,
+      "visits": 102
     }
   ],
   "byDayVisitors7d": [
-    {
-      "date": "2026-12-20",
-      "pageViews": 8244,
-      "visits": 2585
-    },
     {
       "date": "2026-12-21",
       "pageViews": 17404,
@@ -538,18 +533,22 @@
     },
     {
       "date": "2026-12-26",
-      "pageViews": 10406,
-      "visits": 3277
+      "pageViews": 11157,
+      "visits": 3520
+    },
+    {
+      "date": "2026-12-27",
+      "pageViews": 878,
+      "visits": 264
     }
   ],
-  "ts": 1798323814272,
+  "ts": 1798336012291,
   "_meta": {
     "ok": true,
     "errors": [],
     "rawCountriesUnknown": [
       "CH",
-      "BO",
-      "LT"
+      "BO"
     ],
     "rumOk": true,
     "siteTag": "bf54020f1ff6456180c34a69544d8782"
